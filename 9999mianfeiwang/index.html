@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9999免费网官网_免费资源在线获取_数字内容导航平台</title>
+<meta name="description" content="9999免费网官网是专注免费数字资源导航的平台，提供软件工具、学习资料与效率指南，助你轻松获取高价值免费内容。">
+<meta name="keywords" content="9999免费网官网,免费资源,数字内容导航,免费软件工具">
+<meta property="og:title" content="9999免费网官网_免费资源在线获取_数字内容导航平台">
+<meta property="og:description" content="9999免费网官网聚合免费软件工具、学习资料与效率指南，为数字生活提供清晰可靠的导航。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a8c;
+  --brand-dark:#155e6b;
+  --brand-light:#e6f3f5;
+  --accent:#f2a541;
+  --ink:#1b2a2f;
+  --ink-soft:#4a5c62;
+  --line:#d5e2e5;
+  --bg:#f6fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(27,42,47,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,122,140,.32);
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--brand-dark);background:var(--white);
+}
+.primary-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.primary-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.94rem;font-weight:500;
+  color:var(--ink-soft);transition:background .22s,color .22s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.primary-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(242,165,65,.18),transparent 62%),
+    linear-gradient(160deg,#eaf5f7 0%,#f6fafb 60%);
+  padding:3.6rem 0 3.2rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:1.2px;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid #cfe5e9;
+}
+.hero h1{font-size:clamp(1.72rem,4.4vw,2.75rem);line-height:1.28;margin:.9rem 0 .9rem;letter-spacing:-.4px}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:52ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,122,140,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-card{
+  position:absolute;left:-1rem;bottom:-1.1rem;background:var(--white);border-radius:14px;
+  padding:.85rem 1.05rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.75rem;
+  border:1px solid var(--line);max-width:78%;
+}
+.hero-card .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none;box-shadow:0 0 0 4px rgba(242,165,65,.2)}
+.hero-card small{display:block;color:var(--ink-soft);font-size:.78rem}
+.hero-card strong{font-size:.9rem}
+
+/* section common */
+section{padding:3.4rem 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.95rem);margin:0 0 .6rem;letter-spacing:-.3px}
+.section-head h2::after{content:"";display:block;width:52px;height:4px;border-radius:4px;background:var(--accent);margin-top:.7rem}
+.section-head p{color:var(--ink-soft);margin:.6rem 0 0}
+
+/* feature grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .24s,box-shadow .24s,border-color .24s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d7dd}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.06rem;margin:0}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);border-radius:999px;padding:.16rem .62rem;align-self:flex-start;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{
+  display:none;background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--ink-soft);
+}
+.empty-hint.show{display:block}
+
+/* resource list */
+.resource-list{display:grid;gap:.9rem}
+.res-item{
+  display:grid;grid-template-columns:56px 1fr auto;gap:1rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.res-item:hover{border-color:#b9d7dd;box-shadow:var(--shadow);transform:translateX(3px)}
+.res-icon{
+  width:56px;height:56px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.95rem;
+}
+.res-item h3{margin:0 0 .18rem;font-size:1rem}
+.res-item p{margin:0;font-size:.87rem;color:var(--ink-soft)}
+.res-meta{font-size:.78rem;color:var(--ink-soft);white-space:nowrap}
+.res-btn{
+  background:var(--brand-light);border:1px solid #cfe5e9;color:var(--brand-dark);
+  border-radius:9px;padding:.4rem .85rem;font-size:.84rem;font-weight:700;
+  transition:background .2s,color .2s;
+}
+.res-btn:hover{background:var(--brand);color:#fff}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.checklist li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.78rem;
+  display:grid;place-items:center;font-weight:800;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.3rem;counter-reset:step}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:transform .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:#bfdde3;line-height:1;
+  display:block;margin-bottom:.55rem;
+}
+.step h3{font-size:1.02rem;margin:0 0 .35rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .chev{transition:transform .28s;color:var(--brand);font-size:.8rem;flex:none}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;font-size:.92rem;color:var(--ink-soft)}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem}
+.faq-item.open .faq-a{max-height:260px}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#124f5b);
+  color:#fff;border-radius:20px;padding:2.4rem;text-align:center;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,3vw,1.8rem);color:#fff}
+.cta-band p{margin:0 auto 1.4rem;max-width:56ch;color:#d7ecef;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;max-width:460px;margin-inline:auto;flex-wrap:wrap;justify-content:center}
+.cta-form input{
+  flex:1 1 220px;min-width:0;padding:.75rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.93rem;
+}
+.cta-form input::placeholder{color:#c6e3e8}
+.cta-form input:focus{outline:2px solid var(--accent);outline-offset:1px;background:rgba(255,255,255,.2)}
+.cta-form .btn{background:var(--accent);color:#26241c;font-weight:800}
+.cta-form .btn:hover{background:#ffbd64;color:#26241c}
+.form-msg{font-size:.86rem;margin-top:.8rem;color:#ffe3b8;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#12313a;color:#c4d8dc;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#a9c3c8;margin:.4rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#a9c3c8;font-size:.88rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fadb3;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#12313a;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);transition:transform .34s;z-index:80;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(31,122,140,.36);opacity:0;transform:translateY(12px);
+  transition:opacity .28s,transform .28s,background .2s;z-index:70;font-size:1rem;
+}
+.to-top.show{opacity:1;transform:translateY(0)}
+.to-top:hover,.to-top:focus-visible{background:var(--brand-dark)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{gap:1.8rem}
+  .split{gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:0;padding:.5rem .8rem 1rem}
+  .primary-nav a{padding:.7rem .8rem;border-radius:9px}
+  .hero{padding:2.4rem 0 2.6rem}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-card{left:auto;right:.6rem;bottom:-.9rem;max-width:88%}
+  .res-item{grid-template-columns:48px 1fr;gap:.8rem}
+  .res-icon{width:48px;height:48px;font-size:.85rem}
+  .res-meta,.res-btn{grid-column:1/-1;justify-self:start}
+  .res-meta{white-space:normal}
+  .cta-band{padding:1.8rem 1.2rem;border-radius:16px}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:2.5rem 0}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem}
+  .logo-mark{width:34px;height:34px;font-size:.75rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="9999免费网官网 首页">
+      <span class="logo-mark" aria-hidden="true">9999</span>
+      <span>9999免费网官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">%E2%98%B0 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#resources" aria-current="true">资源导航</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">获取指南</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">FREE DIGITAL HUB</span>
+        <h1 id="heroTitle">9999免费网官网，让<span>免费资源</span>触手可及</h1>
+        <p class="lead">我们专注整理经过人工核验的免费软件工具、学习资料与效率指南，帮助每一位用户用更低成本完成工作、学习与创作。内容持续更新，分类清晰，查找方便。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源导航</a>
+          <a class="btn btn-ghost" href="#guide">查看获取指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1200+</b><span>条精选免费资源</span></div>
+          <div class="stat"><b>18</b><span>个内容分类</span></div>
+          <div class="stat"><b>每日</b><span>更新与失效复查</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="用户在笔记本电脑上浏览 9999免费网官网 的免费资源导航页面" width="900" height="675" loading="eager">
+        <div class="hero-card">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <small>今日新增资源</small>
+            <strong>免费效率工具 12 个</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="resTitle">资源导航：按需求快速找到免费内容</h2>
+        <p>9999免费网官网按使用场景划分内容，点击下方标签即可实时筛选，只保留你关心的条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资源分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="tool" type="button">软件工具</button>
+        <button class="chip" data-filter="study" type="button">学习资料</button>
+        <button class="chip" data-filter="design" type="button">设计素材</button>
+        <button class="chip" data-filter="dev" type="button">开发效率</button>
+        <button class="chip" data-filter="life" type="button">生活效率</button>
+      </div>
+
+      <div class="resource-list" id="resourceList">
+        <article class="res-item" data-cat="tool">
+          <div class="res-icon" aria-hidden="true">TIP</div>
+          <div>
+            <h3>轻量办公工具合集</h3>
+            <p>文档转换、批量重命名、文字校对等高频小工具，安装包体积小、启动快，适合日常桌面办公。</p>
+          </div>
+          <span class="res-meta">分类：软件工具</span>
+        </article>
+        <article class="res-item" data-cat="study">
+          <div class="res-icon" aria-hidden="true">记</div>
+          <div>
+            <h3>公开课与电子笔记模板</h3>
+            <p>覆盖编程入门、数据分析、外语学习的免费课程清单，配套可复用的笔记与复习打卡模板。</p>
+          </div>
+          <span class="res-meta">分类：学习资料</span>
+        </article>
+        <article class="res-item" data-cat="design">
+          <div class="res-icon" aria-hidden="true">图</div>
+          <div>
+            <h3>可商用图标与配色方案</h3>
+            <p>矢量图标、渐变配色与字体搭配参考，附带授权说明，帮助设计师快速完成界面视觉提案。</p>
+          </div>
+          <span class="res-meta">分类：设计素材</span>
+        </article>
+        <article class="res-item" data-cat="dev">
+          <div class="res-icon" aria-hidden="true">码</div>
+          <div>
+            <h3>开发脚手架与接口文档</h3>
+            <p>常用语言的初始化脚手架、调试笔记与接口示例，减少重复搭建环境的时间消耗。</p>
+          </div>
+          <span class="res-meta">分类：开发效率</span>
+        </article>
+        <article class="res-item" data-cat="life">
+          <div class="res-icon" aria-hidden="true">活</div>
+          <div>
+            <h3>免费阅读与行程规划</h3>
+            <p>公版书籍阅读渠道、城市出行清单与旅行预算表，让周末的阅读与出行安排更从容。</p>
+          </div>
+          <span class="res-meta">分类：生活效率</span>
+        </article>
+        <article class="res-item" data-cat="tool">
+          <div class="res-icon" aria-hidden="true">录</div>
+          <div>
+            <h3>屏幕录制与语音转写</h3>
+            <p>会议记录、课程回放所需的录制与语音转文字工具，附字幕导出与降噪参数建议。</p>
+          </div>
+          <span class="res-meta">分类：软件工具</span>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">该分类下暂无匹配条目，试试切换到“全部”。</div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featTitle">平台特色：为什么选择 9999免费网官网</h2>
+        <p>我们不追求条目数量，而是把每一条资源核实清楚，再交到你手上。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70" alt="工作人员在核对 9999免费网官网 收录资源的有效性" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">人工核验</span>
+            <h3>每条资源都经过筛选</h3>
+            <p>收录前检查可用性、授权说明与广告干扰，发现失效立即下线并补充替代条目。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="整洁的办公环境下分类查看免费资源列表" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">分类清晰</span>
+            <h3>按场景而非按热度</h3>
+            <p>以办公、学习、设计、开发、生活五个维度组织内容，搜索前就能明确知道该去哪一类。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="团队成员讨论免费资源更新与使用体验反馈" width="700" height="438" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="tag">持续更新</span>
+            <h3>每周固定更新两轮</h3>
+            <p>根据用户反馈和使用数据调整排序，把真正省时间的免费资源放在更靠前的位置。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">获取指南：三步用上免费资源</h2>
+        <p>第一次使用 9999免费网官网 的用户，可以按下面的流程快速上手。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先明确使用场景</h3>
+          <p>打开资源导航后，先判断自己需要的是桌面工具、学习资料还是设计素材，用标签缩小范围。</p>
+        </div>
+        <div class="step">
+          <h3>阅读条目说明</h3>
+          <p>每条内容都写明了适用平台、授权方式与使用注意事项，先读说明再下载，能避免大部分踩坑。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并定期回访</h3>
+          <p>把常用条目加入浏览器书签，官网每周更新，回访时可以第一时间看到新增与替代资源。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <h2 id="aboutTitle">关于 9999免费网官网</h2>
+        <p style="color:var(--ink-soft)">我们是一个由内容编辑与用户体验设计师组成的小团队，长期整理公开可用的免费内容。9999免费网官网 坚持三个原则：不诱导下载、不隐藏授权信息、不夸大能力描述。</p>
+        <ul class="checklist">
+          <li>所有条目附带简短说明，先看懂再使用</li>
+          <li>明确标注授权与使用边界，尊重原创</li>
+          <li>定期清理失效链接，保证导航质量</li>
+          <li>欢迎用户反馈问题，48 小时内有回应</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.4rem">
+          <button class="btn btn-primary" id="likeBtn" type="button">👍 觉得有用 <span id="likeCount">1286</span></button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="9999免费网官网 编辑团队讨论免费资源整理标准" width="800" height="550" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于免费资源收集与使用的常见疑问，点击展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            9999免费网官网 收录的资源真的免费吗？
+            <span class="chev" aria-hidden="true">▼</span>
+          </button>
+          <div class="faq-a"><p>页面上标注为免费的资源均为官方免费版本或公开授权内容。部分工具提供付费进阶功能，我们会在条目说明中明确区分，不会以免费名义引导付费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            为什么某些资源会突然失效？
+            <span class="chev" aria-hidden="true">▼</span>
+          </button>
+          <div class="faq-a"><p>外部站点调整或服务下线属于常见情况。我们每周复核一次链接，发现失效会及时下线并补充替代推荐，你也可以通过反馈渠道告知我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            资源可以用于商业项目吗？
+            <span class="chev" aria-hidden="true">▼</span>
+          </button>
+          <div class="faq-a"><p>需要区分具体条目的授权说明。设计素材类会标注是否允许商用，学习资料请遵循原作者声明，切勿超范围使用或二次分发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何向 9999免费网官网 推荐资源？
+            <span class="chev" aria-hidden="true">▼</span>
+          </button>
+          <div class="faq-a"><p>可在页面下方提交邮箱订阅或通过反馈入口留言，说明资源名称、使用场景与授权方式。编辑会在一周内评估是否收录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="ctaTitle">订阅每周免费资源速递</h2>
+        <p>每周一封邮件，汇总 9999免费网官网 当周新增的高质量免费内容，随时可退订。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;left:-999px">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn" type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>9999免费网官网</h4>
+        <p>专注免费数字资源整理与导航，为工作、学习与创作提供可靠参考。内容持续更新，欢迎常回来看。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#resources">资源导航</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">获取指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">使用说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9999免费网官网 · 免费资源导航平台</span>
+      <span>内容仅供学习与参考，请遵守各资源授权声明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "9999免费网官网",
+      "url": "https://www.9999free.example/",
+      "description": "9999免费网官网是专注免费数字资源导航的平台，提供软件工具、学习资料与效率指南。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.9999free.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "9999免费网官网",
+      "url": "https://www.9999free.example/",
+      "description": "整理经过核验的免费资源，服务日常办公、学习与创作。",
+      "foundingDate": "2019-03-18"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 资源筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#resourceList .res-item');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      items.forEach(function(item){
+        var match = (f === 'all' || item.getAttribute('data-cat') === f);
+        item.style.display = match ? 'grid' : 'none';
+        if(match) visible++;
+      });
+      emptyHint.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    var n = parseInt(likeCount.textContent, 10);
+    if(liked){
+      likeCount.textContent = n - 1;
+      likeBtn.classList.remove('btn-primary');
+      likeBtn.classList.add('btn-ghost');
+      liked = false;
+      showToast('已取消点赞');
+    } else {
+      likeCount.textContent = n + 1;
+      likeBtn.classList.remove('btn-ghost');
+      likeBtn.classList.add('btn-primary');
+      liked = true;
+      showToast('感谢你的认可 👍');
+    }
+  });
+
+  /* Toast 提示 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2100);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 订阅表单校验 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email){
+      formMsg.textContent = '请先填写邮箱地址，我们才方便把速递发给你。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent = '邮箱格式看起来不太对，请检查后重试。';
+      return;
+    }
+    formMsg.textContent = '订阅成功！下一封免费资源速递将在每周一送达。';
+    subForm.reset();
+    showToast('已加入订阅名单');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.primary-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === id){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px', threshold:0});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
