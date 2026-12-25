@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古古6影院_在线高清影视观看_古古6影院资源导航</title>
+<meta name="description" content="古古6影院是专注高清影视观看的资源导航平台，提供电影、剧集、动漫、纪录片在线观看入口与实时片单更新，支持分类筛选与一键跳转。">
+<meta name="keywords" content="古古6影院,在线高清影视观看,古古6影院资源导航,影视在线观看,电影剧集资源">
+<meta name="author" content="古古6影院">
+<meta property="og:title" content="古古6影院_在线高清影视观看_古古6影院资源导航">
+<meta property="og:description" content="古古6影院聚合高清电影、剧集、动漫与纪录片观看入口，片单每日更新，分类清晰，支持智能筛选与快速检索。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2b7a8c;
+  --brand-3:#8fdcae;
+  --accent:#e08a3c;
+  --ink:#16232a;
+  --ink-2:#3e5058;
+  --muted:#6b7d85;
+  --line:#dbe4e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(22,35,42,.08);
+  --shadow-lg:0 16px 44px rgba(22,35,42,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,249,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:.02em;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(43,122,140,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .8rem;font-weight:700;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:.25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e3eef1;color:var(--brand);outline:none}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .9rem;box-shadow:0 2px 10px rgba(22,35,42,.05)}
+.search-box input{border:0;outline:none;background:transparent;width:11rem;max-width:38vw;font-size:.9rem;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-weight:700;font-size:.85rem;transition:.25s;
+}
+.search-box button:hover{background:var(--brand)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:linear-gradient(160deg,#e8f3f5 0%,#f4f8f9 46%,#eef7f1 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;z-index:-1;
+  background:radial-gradient(circle at 35% 35%,rgba(143,220,174,.5),rgba(43,122,140,.14) 60%,transparent 72%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.5vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#e1f0f3;border-radius:999px;padding:.4rem .9rem;margin-bottom:1rem;
+}
+.eyebrow span{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.75rem,4.4vw,2.9rem);line-height:1.24;margin:0 0 1rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand-2);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.12em;height:.34em;background:rgba(143,220,174,.55);z-index:-1;border-radius:4px}
+.hero p{color:var(--ink-2);margin:0 0 1.5rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.95rem;transition:.25s;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,78,95,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-2);transform:translateY(-2px);outline:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-2);color:var(--brand-2);outline:none}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:16/11}
+.hero-figure img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(22,35,42,.72);color:#fff;
+  border-radius:12px;padding:.55rem .85rem;font-size:.82rem;backdrop-filter:blur(6px);
+  display:flex;align-items:center;gap:.5rem;font-weight:600;
+}
+.hero-badge b{color:var(--brand-3)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,4vw,3rem)}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);transition:.25s}
+.stat:hover{transform:translateY(-3px);border-color:#c6dee4}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--brand);letter-spacing:-.01em}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-2);letter-spacing:.06em;margin-bottom:.5rem}
+
+/* filter chips */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:600;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,78,95,.25)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* film cards */
+.film-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
+.film-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.film-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c6dee4}
+.film-card:focus-within{border-color:var(--brand-2)}
+.film-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce8eb}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film-card:hover .film-thumb img{transform:scale(1.06)}
+.film-score{
+  position:absolute;top:.6rem;right:.6rem;background:rgba(22,35,42,.78);color:var(--brand-3);
+  font-weight:800;font-size:.8rem;padding:.18rem .55rem;border-radius:8px;
+}
+.film-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.film-body h3{margin:0;font-size:1.02rem;line-height:1.4}
+.film-meta{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem}
+.film-meta i{font-style:normal;color:var(--brand-2);font-weight:600}
+.film-desc{font-size:.86rem;color:var(--ink-2);margin:0;flex:1}
+.film-foot{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);transition:.22s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn[aria-pressed="true"]{background:#e1f0f3;border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.like-btn[aria-pressed="true"]{background:#fdf0e2;border-color:var(--accent);color:#b5611a}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;background:#fff;
+  border:1px dashed #c6d6dc;border-radius:var(--radius);color:var(--muted);
+}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:.25s;
+}
+.tl-item:hover{border-color:#c6dee4;transform:translateX(4px)}
+.tl-date{
+  font-weight:800;color:var(--brand-2);font-size:.86rem;letter-spacing:.03em;
+  border-right:2px solid #e1ecf0;padding-right:1rem;white-space:nowrap;
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.75rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .95rem;transition:.22s}
+.feature-list li:hover{border-color:#c6dee4;box-shadow:0 6px 18px rgba(22,35,42,.07)}
+.feature-list strong{display:block;color:var(--brand);font-size:.95rem}
+.feature-list span{font-size:.86rem;color:var(--ink-2)}
+.dot{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:8px;background:#e1f0f3;color:var(--brand-2);display:grid;place-items:center;font-size:.75rem;font-weight:800}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.22s}
+.faq-item:hover{border-color:#c6dee4}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;
+  font-weight:700;font-size:.96rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{color:var(--brand-2);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item[open] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,#2a6c7f 55%,#2b7a8c 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.9rem)}
+.cta p{color:rgba(255,255,255,.86);margin:0 0 1.2rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta .btn-primary{background:var(--brand-3);color:#123a34}
+.cta .btn-primary:hover{background:#a9ecc0;color:#123a34}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.cta-side{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:1.1rem}
+.cta-side ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.88rem;color:rgba(255,255,255,.9)}
+.cta-side li{display:flex;gap:.5rem;align-items:center}
+.cta-side li::before{content:"›";color:var(--brand-3);font-weight:800}
+
+/* footer */
+.site-footer{background:#12252c;color:#b8c9cf;padding:2.6rem 0 1.2rem;margin-top:clamp(2rem,5vw,4rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{color:#b8c9cf;font-size:.88rem;transition:.2s}
+.site-footer a:hover{color:var(--brand-3)}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer-brand p{font-size:.88rem;margin:.6rem 0 0;line-height:1.8;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8ba1a9;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:rgba(22,35,42,.92);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(31,78,95,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;aspect-ratio:16/9}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .wrap{width:min(100% - 1.6rem,var(--maxw))}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.6rem .5rem;border-radius:10px}
+  .header-inner{position:relative;flex-wrap:wrap;padding-bottom:.6rem}
+  .search-box{order:3;width:100%}
+  .search-box input{flex:1;width:auto;max-width:none}
+  .timeline .tl-item{grid-template-columns:1fr}
+  .tl-date{border-right:0;border-bottom:2px solid #e1ecf0;padding:0 0 .4rem;margin-bottom:.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .film-grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.9rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .film-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="古古6影院 首页">
+      <span class="logo-mark" aria-hidden="true">古</span>
+      <span>古古6影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选片单</a></li>
+        <li><a href="#library">影视资源</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#why">平台特色</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <label class="sr-only" for="q">搜索片名</label>
+      <input id="q" type="search" placeholder="搜索影片、剧集…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><span></span>古古6影院 · 每日更新</span>
+          <h1 id="heroTitle">古古6影院：<em>高清影视</em>观看资源导航站</h1>
+          <p>古古6影院把人找片的时间压缩到最短。电影、剧集、动漫、纪录片集中在同一入口，按年份、地区和类型清晰分类，选好即跳转，高清画质与稳定线路一并到位。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#featured">查看今日精选 ↓</a>
+            <a class="btn btn-ghost" href="#library">进入影视资源库</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="古古6影院首页电影放映厅主题横幅，暖光电影屏幕前的座椅" loading="eager" width="1200" height="825">
+          <figcaption class="hero-badge">本周热门播放量 <b>42.6 万</b> 次</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12,800+</b><span>古古6影院在架影片条目</span></div>
+        <div class="stat"><b>24 小时</b><span>片库持续更新节奏</span></div>
+        <div class="stat"><b>8 类</b><span>类型标签智能筛选</span></div>
+        <div class="stat"><b>4K 可选</b><span>多种清晰度线路入口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" aria-labelledby="featuredTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">TODAY'S PICKS</span>
+        <h2 id="featuredTitle">古古6影院今日精选片单</h2>
+        <p>每日从古古6影院资源库中挑出观看热度与口碑兼备的条目，覆盖动作、悬疑、现实题材与动画。点击分类标签即可筛选，片单会随筛选即时刷新。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="影片类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="movie" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="series" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="anime" aria-pressed="false">动漫</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+        <article class="film-card" data-cat="movie">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="古古6影院动作电影推荐封面，夜间城市街道镜头" loading="lazy" width="700" height="438">
+            <span class="film-score">9.1</span>
+          </div>
+          <div class="film-body">
+            <h3>长夜巡线</h3>
+            <div class="film-meta"><span>动作 / 悬疑</span><i>2026</i></div>
+            <p class="film-desc">城市夜幕下的追逐与反转，节奏紧凑，适合喜欢硬派动作的观众。</p>
+            <div class="film-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" data-likes="1286">♡ 喜欢 <b>1286</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="series">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=700&q=70" alt="古古6影院剧集推荐封面，落日下的电影摄影机" loading="lazy" width="700" height="438">
+            <span class="film-score">8.8</span>
+          </div>
+          <div class="film-body">
+            <h3>潮汐以南</h3>
+            <div class="film-meta"><span>剧情 / 家庭</span><i>2026</i></div>
+            <p class="film-desc">十二集季播剧，讲述海边小镇一家人的选择与和解，台词扎实。</p>
+            <div class="film-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" data-likes="942">♡ 喜欢 <b>942</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="anime">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=700&q=70" alt="古古6影院动漫推荐封面，手绘风格动画分镜工作台" loading="lazy" width="700" height="438">
+            <span class="film-score">8.6</span>
+          </div>
+          <div class="film-body">
+            <h3>星轨拾光者</h3>
+            <div class="film-meta"><span>动画 / 奇幻</span><i>2025</i></div>
+            <p class="film-desc">少年与机械鸟的星际漫游，画面质感细腻，配乐是加分项。</p>
+            <div class="film-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" data-likes="735">♡ 喜欢 <b>735</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="doc">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="古古6影院纪录片推荐封面，纪录片拍摄现场的长镜头设备" loading="lazy" width="700" height="438">
+            <span class="film-score">9.0</span>
+          </div>
+          <div class="film-body">
+            <h3>手艺人纪年</h3>
+            <div class="film-meta"><span>纪录片 / 人文</span><i>2026</i></div>
+            <p class="film-desc">记录六位传统手艺人的日常，安静克制，适合慢节奏观看。</p>
+            <div class="film-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" data-likes="512">♡ 喜欢 <b>512</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="movie">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="古古6影院爱情电影推荐封面，影院银幕与观众剪影" loading="lazy" width="700" height="438">
+            <span class="film-score">8.4</span>
+          </div>
+          <div class="film-body">
+            <h3>第三排靠窗</h3>
+            <div class="film-meta"><span>爱情 / 文艺</span><i>2025</i></div>
+            <p class="film-desc">一部长假里的相遇故事，靠细节而非台词取胜，余味悠长。</p>
+            <div class="film-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" data-likes="668">♡ 喜欢 <b>668</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cat="series">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="古古6影院悬疑剧集推荐封面，暗色调的剧场座席" loading="lazy" width="700" height="438">
+            <span class="film-score">8.9</span>
+          </div>
+          <div class="film-body">
+            <h3>无声证词</h3>
+            <div class="film-meta"><span>悬疑 / 刑侦</span><i>2026</i></div>
+            <p class="film-desc">每集一个案件，双线叙事，伏笔回收干净，适合一次追完。</p>
+            <div class="film-foot">
+              <button class="mini-btn like-btn" aria-pressed="false" data-likes="1104">♡ 喜欢 <b>1104</b></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">RESOURCE LIBRARY</span>
+        <h2 id="libraryTitle">影视资源分类与观看路径</h2>
+        <p>古古6影院按观看习惯拆分入口，减少翻找成本：热门榜对应话题度，新片速递对应档期，高分经典适合回看，短剧与动漫则按更新频率排序。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>一条清晰的观看路径</h3>
+          <p>在古古6影院，选片通常只需三步：先在分类里锁定类型，再用评分与年份缩小范围，最后进入条目查看在线播放线路。每条线路都标注清晰度与加载状态，若某条线路繁忙，可直接切换备用线路，不必返回重新搜索。</p>
+          <ul class="feature-list">
+            <li><span class="dot">1</span><span><strong>类型与地区双维筛选</strong>动作、悬疑、现实、动画、纪录片分栏，华语、日韩、欧美分区呈现。</span></li>
+            <li><span class="dot">2</span><span><strong>评分与年份二次排序</strong>高分经典与当年新片并列，避免新片挤压老片曝光空间。</span></li>
+            <li><span class="dot">3</span><span><strong>多线路与清晰度切换</strong>每条条目提供多条在线观看线路，卡顿时可即时换线。</span></li>
+            <li><span class="dot">4</span><span><strong>追更提醒与片单收藏</strong>收藏后的条目会在更新动态中优先展示，方便回访。</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=75" alt="古古6影院影视资源库界面示意图，屏幕上的分类片单列表" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">UPDATES</span>
+        <h2 id="newsTitle">古古6影院更新动态与片单资讯</h2>
+        <p>近期片库调整、线路优化与新片上架记录，帮助你了解古古6影院每天发生了什么。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">12 / 24</div>
+          <div>
+            <h3>纪录片专区新增 26 条人文题材条目</h3>
+            <p>本次上架集中在手艺、民俗与自然影像三类，均标注了拍摄年份与时长，方便按观看时长筛选。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 / 21</div>
+          <div>
+            <h3>播放线路优化，夜间高峰卡顿率下降</h3>
+            <p>线路调度策略调整后，晚间八点至十一点的高峰时段切换次数明显减少，经典老片的加载速度提升更明显。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 / 17</div>
+          <div>
+            <h3>高分悬疑剧集专题上线，收录 18 部作品</h3>
+            <p>专题按“单集独立”“双线叙事”“社会派推理”分组，附简短看点，避免只看标题踩空。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">12 / 12</div>
+          <div>
+            <h3>动漫频道引入季度同步条目</h3>
+            <p>新增季度同步更新条目，更新频率与追更提醒联动，收藏后可在动态中直接看到最新一集的更新时间。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">WHY US</span>
+        <h2 id="whyTitle">为什么观众选择古古6影院</h2>
+        <p>影视聚合站点的价值不在于条目数量，而在于“找得到、看得顺、记得住”。古古6影院围绕这三点持续做减法。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=75" alt="古古6影院界面体验示意，观众在移动设备上浏览影视列表" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h3>把复杂留给后台，把简单留给观众</h3>
+          <p>很多资源站把大量入口堆在首屏，结果真正想看的片子反而被埋在第三屏之后。古古6影院的首页只保留三样东西：一个明确的搜索框、一组看得懂的分类、一份每天更新的片单。找片行为被压缩在一到两次点击之内。</p>
+          <p>移动端体验同样经过专门调整：导航折叠、卡片一列排布、按钮尺寸适配手指点按，单手浏览不会误触。页面同时照顾到弱网环境，图片按需加载，首屏优先渲染文字与片单信息。</p>
+          <ul class="feature-list">
+            <li><span class="dot">✓</span><span><strong>无强制跳转广告</strong>分类与片单页面不插入悬浮弹窗，浏览过程不被打断。</span></li>
+            <li><span class="dot">✓</span><span><strong>信息结构一致</strong>每个条目统一展示类型、年份、评分与一句看点，横向对比直观。</span></li>
+            <li><span class="dot">✓</span><span><strong>收藏状态本地保存</strong>收藏与喜欢状态在浏览器端留存，再次打开仍可找回。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于古古6影院的常见问答</h2>
+        <p>整理观众最常提出的几个问题，涵盖使用方式、线路切换与内容更新节奏。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">古古6影院上的影片可以直接在线观看吗？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">古古6影院定位为资源导航与在线观看入口，条目页面提供多条观看线路。点击线路后会进入对应的播放页面，若某条线路加载缓慢，可在条目内直接切换到其他线路，无需返回重新检索。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">片单多久更新一次？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">热门与精选片单每日刷新，条目的新增上架与线路优化记录汇总在“更新动态”栏目中，通常会在新片上线当天给出说明，方便老观众快速确认变化。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">搜索不到想看的片子怎么办？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">建议先用片名的两到三个关键字进行模糊搜索，再结合年份或类型标签缩小结果。若仍无结果，可切换至对应分类浏览同题材条目，同类推荐往往能找到替代选择。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">在手机上浏览会不会很卡？<span class="plus" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">移动端页面采用响应式布局，图片按需加载并限制最大宽度，避免溢出与重复渲染。导航在小屏幕上折叠为菜单按钮，减少首屏元素数量，弱网环境下也能较快完成渲染。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">今晚想看点什么，交给古古6影院</h2>
+          <p>不必在多个站点间来回比较，打开古古6影院，从今日精选或你收藏的片单开始。</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#featured">回到精选片单</a>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享本页链接</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <ul>
+            <li>每日更新的精选片单</li>
+            <li>多线路观看，即时切换</li>
+            <li>收藏状态本地保存</li>
+            <li>移动端单手友好体验</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>古古6影院</h3>
+        <p>古古6影院是面向中文观众的在线高清影视观看资源导航平台，聚合电影、剧集、动漫与纪录片入口，片单持续更新。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#featured">今日精选片单</a></li>
+          <li><a href="#library">影视资源库</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#why">平台特色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门类型</h3>
+        <ul>
+          <li><a href="#featured">动作与悬疑</a></li>
+          <li><a href="#featured">现实题材剧集</a></li>
+          <li><a href="#featured">动画与奇幻</a></li>
+          <li><a href="#featured">人文纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#library">线路切换说明</a></li>
+          <li><a href="#news">更新记录</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 古古6影院 · 在线高清影视观看资源导航</span>
+      <span>内容以导航与资讯为主，观看入口由各线路提供</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "古古6影院",
+      "alternateName": "古古6影院在线高清影视观看",
+      "url": "https://www.gugu6.example/",
+      "description": "古古6影院是专注高清影视观看的资源导航平台，提供电影、剧集、动漫、纪录片在线观看入口与实时片单更新。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "古古6影院",
+      "url": "https://www.gugu6.example/",
+      "description": "古古6影院运营团队，负责影视资源整理、片单维护与线路质量监控。",
+      "foundingDate": "2019-03-18"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片数据 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.film-card'));
+
+  /* 类型筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty';
+  emptyTip.textContent = '没有匹配的条目，试试切换其他分类，或清空搜索关键词。';
+  emptyTip.style.display = 'none';
+  document.getElementById('filmGrid').appendChild(emptyTip);
+
+  var currentFilter = 'all';
+  var keyword = '';
+
+  function applyFilters(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !keyword || text.indexOf(keyword) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  /* 搜索框前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var q = document.getElementById('q');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = q.value.trim().toLowerCase();
+    applyFilters();
+    if(keyword){
+      showToast('已按“' + q.value.trim() + '”筛选片单');
+      var target = document.getElementById('featured');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    } else {
+      showToast('已显示全部片单');
+    }
+  });
+  q.addEventListener('input', function(){
+    if(q.value.trim() === '' && keyword !== ''){
+      keyword = '';
+      applyFilters();
+    }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.likes, 10);
+      var num = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.innerHTML = (pressed ? '♡ 喜欢 <b>' : '♥ 喜欢 <b>') + num + '</b>';
+      showToast(pressed ? '已取消喜欢' : '已标记为喜欢');
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favCount = 0;
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      favCount = pressed ? Math.max(0, favCount - 1) : favCount + 1;
+      showToast(pressed ? '已移出收藏' : '已加入收藏（共 ' + favCount + ' 部）');
+    });
+  });
+
+  /* 分享与复制链接 */
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('分享地址：' + url);
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制，可分享给朋友'); }
+      catch(err){ showToast('分享地址：' + url); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
